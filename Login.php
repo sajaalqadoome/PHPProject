@@ -22,7 +22,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         // هنا يتم التأكد من كلمة المرور
         if ($password === $user['password']) {
             $_SESSION['user_id'] = $user['user_id']; // تخزين الجلسة
-            header("Location: products.php");
+            header("Location:./anon-ecommerce-website/index.php");
             exit;
         } else {
             $error = "Incorrect email or password.";
